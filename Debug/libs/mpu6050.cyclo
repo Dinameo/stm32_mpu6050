@@ -1,0 +1,8 @@
+../libs/mpu6050.c:8:9:MPU6050_Init	2
+../libs/mpu6050.c:49:9:MPU6050_Cvt2Int16	1
+../libs/mpu6050.c:50:6:MPU6050_Read_Accel	2
+../libs/mpu6050.c:60:6:MPU6050_Read_Gyro	2
+../libs/mpu6050.c:70:6:MPU6050_Read_Temp	2
+../libs/mpu6050.c:78:6:MPU6050_Read_All	2
+../libs/mpu6050.c:94:7:MPU6050_Cvt_Data_Raw	1
+../libs/mpu6050.c:98:6:MPU6050_Cvt_Data_Receiver	4

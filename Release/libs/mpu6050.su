@@ -1,0 +1,8 @@
+../libs/mpu6050.c:8:9:MPU6050_Init	48	static
+../libs/mpu6050.c:49:9:MPU6050_Cvt2Int16	0	static
+../libs/mpu6050.c:50:6:MPU6050_Read_Accel	32	static
+../libs/mpu6050.c:60:6:MPU6050_Read_Gyro	32	static
+../libs/mpu6050.c:70:6:MPU6050_Read_Temp	32	static
+../libs/mpu6050.c:78:6:MPU6050_Read_All	48	static
+../libs/mpu6050.c:94:7:MPU6050_Cvt_Data_Raw	8	static
+../libs/mpu6050.c:98:6:MPU6050_Cvt_Data_Receiver	16	static
